@@ -45,7 +45,7 @@ public class MainActivity extends Activity {
         super.onCreate(savedInstanceState);
 
         // Configure Adivery once.
-        try { Adivery.configure(this, APP_KEY); } catch (Throwable ignored) {}
+        try { Adivery.configure(getApplication(), APP_KEY); } catch (Throwable ignored) {}
 
         webView = new WebView(this);
         webView.setWebViewClient(new WebViewClient());
